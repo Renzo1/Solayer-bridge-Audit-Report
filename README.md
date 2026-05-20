@@ -2,12 +2,14 @@
 
 > By Kris RenZo
 
+This was an [audit contest](https://cantina.xyz/code/0f543452-2076-438f-86ae-bbd6b065fffb/overview) hosted by Cantina
+
 **Findings (my findings / total findings)**
 
 - H: 2/3
 - M: 3/6 (M-04 excluded)
 
-[Contest Page](https://cantina.xyz/code/0f543452-2076-438f-86ae-bbd6b065fffb/overview)
+
 
 ## \[H-01\] Lack of Access Control in Signature Verification Leads to False Verification and Theft
 
