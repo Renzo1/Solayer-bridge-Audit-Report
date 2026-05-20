@@ -2,6 +2,10 @@
 
 > By Kris RenZo
 
+## About Solayer
+The Solayer Bridge (sBridge) is a canonical, SVM-native cross-chain bridge specifically designed to securely transfer assets and execute cross-chain transactions between Solana and Solayer environments. Unlike generic multichain bridges, sBridge is tightly aligned with the Solana Virtual Machine (SVM) execution semantics, enhancing interoperability, performance, and security.
+
+
 This was an [audit contest](https://cantina.xyz/code/0f543452-2076-438f-86ae-bbd6b065fffb/overview) hosted by Cantina
 
 **Findings (my findings / total findings)**
